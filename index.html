@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Victor Tran — Senior Fullstack / Systems Engineer</title>
+<meta name="description" content="Victor Tran (baysao): Senior Fullstack & Systems Engineer, 15+ years. High-load systems, CDN, cloud, blockchain Layer 2, AI agent tooling. Ho Chi Minh City, Vietnam. Open to senior roles and consulting.">
+<meta name="author" content="Victor Tran">
+<meta property="og:title" content="Victor Tran — Senior Fullstack / Systems Engineer">
+<meta property="og:description" content="15+ years building high-load systems, CDN, cloud, and blockchain Layer 2. Ho Chi Minh City, Vietnam. Open to senior roles and consulting.">
+<meta property="og:type" content="profile">
+<link rel="canonical" href="https://baysao.github.io/">
+<style>
+:root{
+  --bg:#f7f8fa;
+  --surface:#ffffff;
+  --surface-2:#f0f2f5;
+  --border:#e3e6ec;
+  --text:#1a1d24;
+  --text-muted:#5a6270;
+  --text-soft:#8a92a0;
+  --accent:#1d4ed8;
+  --accent-soft:#eaf0ff;
+  --accent-dark:#1e3a8a;
+  --success:#15803d;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 4px 12px rgba(16,24,40,.06);
+  --radius:12px;
+  --radius-sm:8px;
+  --maxw:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+header.hero{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fff;padding:64px 0 56px}
+.hero-inner{display:flex;flex-direction:column;gap:20px}
+.hero h1{font-size:clamp(2rem,5vw,3rem);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.hero .role{font-size:1.15rem;opacity:.9;font-weight:500}
+.hero .loc{font-size:.95rem;opacity:.75}
+.hero .tag{max-width:720px;font-size:1.05rem;opacity:.92;line-height:1.55}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .12s ease,background .12s ease}
+.btn-primary{background:#fff;color:#1e3a8a}
+.btn-primary:hover{background:#eaf0ff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.25)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-1px)}
+nav.top{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
+nav.top .container{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:16px;flex-wrap:wrap}
+nav.top .brand{font-weight:700;color:var(--text)}
+nav.top .links{display:flex;gap:18px;font-size:.9rem;flex-wrap:wrap}
+nav.top .links a{color:var(--text-muted)}
+nav.top .links a:hover{color:var(--accent)}
+main{padding:48px 0}
+section{margin-bottom:56px}
+section h2{font-size:1.5rem;font-weight:700;letter-spacing:-.01em;margin-bottom:20px;padding-bottom:8px;border-bottom:2px solid var(--accent);display:inline-block}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin-bottom:16px}
+.card h3{font-size:1.1rem;font-weight:600;margin-bottom:4px}
+.card .meta{color:var(--text-muted);font-size:.9rem;margin-bottom:10px}
+.card ul{padding-left:20px;color:var(--text)}
+.card ul li{margin-bottom:6px}
+.timeline{position:relative;padding-left:24px}
+.timeline::before{content:"";position:absolute;left:8px;top:4px;bottom:4px;width:2px;background:var(--border)}
+.tl-item{position:relative;margin-bottom:28px}
+.tl-item::before{content:"";position:absolute;left:-20px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--surface);box-shadow:0 0 0 2px var(--accent)}
+.tl-item .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:6px}
+.tl-item .title{font-weight:600;font-size:1.05rem}
+.tl-item .company{color:var(--accent);font-weight:600}
+.tl-item .dates{color:var(--text-soft);font-size:.85rem}
+.tl-item ul{padding-left:18px;margin-top:6px}
+.tl-item ul li{margin-bottom:4px;font-size:.95rem}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.skill-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+.skill-card h3{font-size:.95rem;font-weight:600;color:var(--accent-dark);margin-bottom:10px;text-transform:uppercase;letter-spacing:.04em}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--surface-2);border:1px solid var(--border);padding:4px 10px;border-radius:999px;font-size:.85rem;color:var(--text)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.proj{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:8px;transition:transform .15s ease,box-shadow .15s ease}
+.proj:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(16,24,40,.1)}
+.proj h3{font-size:1.05rem;font-weight:600}
+.proj h3 a{color:var(--text)}
+.proj h3 a:hover{color:var(--accent)}
+.proj .desc{color:var(--text-muted);font-size:.92rem;flex:1}
+.proj .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.proj .tag{background:var(--accent-soft);color:var(--accent-dark);padding:3px 9px;border-radius:6px;font-size:.78rem;font-weight:500}
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.edu{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+.edu h3{font-size:1rem;font-weight:600;margin-bottom:2px}
+.edu .meta{color:var(--text-muted);font-size:.9rem}
+.cert-list{display:flex;flex-wrap:wrap;gap:8px}
+.cert{background:var(--surface);border:1px solid var(--border);padding:8px 14px;border-radius:8px;font-size:.9rem}
+.contact{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px;text-align:center}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--text-muted);max-width:600px;margin:0 auto 20px}
+.contact .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+footer{padding:32px 0;text-align:center;color:var(--text-soft);font-size:.85rem;border-top:1px solid var(--border)}
+@media (max-width:640px){
+  header.hero{padding:48px 0 40px}
+  main{padding:32px 0}
+  section{margin-bottom:40px}
+  .container{padding:0 16px}
+  nav.top .container{padding:10px 16px}
+}
+</style>
+</head>
+<body>
+<nav class="top">
+  <div class="container">
+    <span class="brand">Victor Tran</span>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-inner">
+    <h1>Victor Tran</h1>
+    <div class="role">Senior Fullstack &amp; Systems Engineer</div>
+    <div class="loc">Ho Chi Minh City, Vietnam</div>
+    <p class="tag">15+ years building high-load systems, CDN, cloud infrastructure, and blockchain Layer 2. I design and ship production systems in Rust, C/C++, Java, and Python — from Unix kernel-level tuning to distributed ad networks serving 150M+ impressions a day.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="mailto:baysao@gmail.com">Email me</a>
+      <a class="btn btn-ghost" href="https://github.com/baysao" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/baysao" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="assets/Profile.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+<section id="about">
+  <h2>About</h2>
+  <div class="card">
+    <p>Strong background in Computer Science with a focus on AI, algorithms, programming paradigms, OOP, and design patterns. Proficient in C/C++, Java, Python, and JavaScript. Over 7 years working with Unix systems — OS tuning, network optimization, security, and low-level kernel APIs (shared memory, semaphores, sockets, file systems). 9+ years designing and operating high-load systems: performance, high availability, scalability, distributed systems, and big data.</p>
+    <p style="margin-top:12px">Most recently Research &amp; Development Manager at 9Pay, leading CDP, BI, and ML-driven analytics. Before that, built Vietnam's top telco-grade CDN (SaoBacDau), a blockchain distribution network (MassbitRoute), Layer 2 scaling solutions, and ad systems for FPT Online and NCT Corporation handling 150M+ daily impressions.</p>
+    <p style="margin-top:12px">Open to senior fullstack / systems / infrastructure / blockchain roles and consulting. Commercial engagements run through <a href="https://github.com/solabit" target="_blank" rel="noopener">@solabit</a>.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="head"><span class="title">Research And Development Manager</span><span class="company">9Pay</span><span class="dates">Apr 2022 – Mar 2024</span></div>
+      <ul>
+        <li>Researched and implemented solutions to optimize system performance, reducing latency and improving scalability.</li>
+        <li>Led development of a Customer Data Platform (CDP) to centralize customer insights for marketing and sales.</li>
+        <li>Designed and built a Business Intelligence (BI) system integrating multiple data sources for real-time analytics.</li>
+        <li>Streamlined data pipelines for efficient processing and storage; applied ML to derive actionable insights from large datasets.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Technical Product Manager</span><span class="company">Codelight</span><span class="dates">Oct 2021 – Oct 2023 · Ho Chi Minh City</span></div>
+      <ul>
+        <li>Led MassbitRoute — a decentralized Blockchain Distribution Network (BDN) using a global network of optimized servers to enhance blockchain performance and scalability.</li>
+        <li>Investigated and built Layer 2 scaling solutions to optimize blockchain transaction speeds and reduce costs.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Senior Team Lead</span><span class="company">VNG CLOUD</span><span class="dates">Mar 2019 – Sep 2021 · Vietnam</span></div>
+      <ul>
+        <li>vDNS as a Service: scalable DNS management service similar to AWS Route53.</li>
+        <li>Database as a Service (DBaaS): cloud database solution using Trove OpenStack for automated provisioning and scaling.</li>
+        <li>vCDN: virtual content delivery network focused on web acceleration, WAF security, and media streaming efficiency.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Technical Manager</span><span class="company">SaoBacDau Digital Technologies</span><span class="dates">Jan 2016 – Mar 2019 · Ho Chi Minh</span></div>
+      <ul>
+        <li>Led Vietnam's top telco-grade CDN: largest bandwidth and capacity, integrated with the country's top three telecom providers.</li>
+        <li>Designed high-performance, low-latency architecture; optimized distributed caching for efficiency and scalability.</li>
+        <li>Implemented real-time traffic analysis, monitoring, and predictive analytics; built OTT streaming solutions (HTML5 HLS player, P2P, interactive CTA).</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Technical Manager</span><span class="company">Goldsun Focus Media</span><span class="dates">Jan 2015 – Jan 2016 · Ho Chi Minh City</span></div>
+      <ul>
+        <li>Led a location-based WiFi marketing platform (similar to Cloud4Wi) with Meteor and Node.js.</li>
+        <li>Developed and optimized OpenWrt-based firmware for network performance and security.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Technical Manager</span><span class="company">VietbuzzAd</span><span class="dates">May 2014 – Jan 2015</span></div>
+      <ul>
+        <li>Technical advisor for all customer projects; led development of sites for KFC Vietnam, CGV, and more, plus mobile apps.</li>
+        <li>Developed 1ClickFM — the leading social radio platform in Vietnam.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Technical Director of Advert System</span><span class="company">New Horizon Internet JSC.</span><span class="dates">Apr 2013 – May 2014 · Ho Chi Minh</span></div>
+      <ul>
+        <li>Led the advertising system for Vietnam's second-largest search gateway (web + mobile).</li>
+        <li>Integrated Wada Portal, Wada Browser, Wada Wi-Fi maps; third-party ads (Sofialys, Adwired); SMS marketing with Gmobile.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Technical Team Lead</span><span class="company">FPT Online</span><span class="dates">Apr 2012 – Nov 2013 · Vietnam</span></div>
+      <ul>
+        <li>Developed eClick.vn ad management system for vnexpress.net, ngoisao.net, and others — 150M+ impressions/day.</li>
+        <li>Designed technical architecture and backend for a complex, high-performance, highly available system.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Technical Team Lead / Senior Systems Engineer</span><span class="company">NCT Corporation</span><span class="dates">Jul 2010 – Apr 2012 · Vietnam</span></div>
+      <ul>
+        <li>Maintained and deployed services for nhaccuatui.com (second-largest online music site in Vietnam).</li>
+        <li>Built song/video recommendation system (Hadoop, Hive, Gearman); media conversion (ffmpeg, MP4Box); streaming (lighttpd).</li>
+        <li>Resolved distributed storage issues (Lustre, Gluster, NFS); load balancing (HAProxy, Nginx); monitoring (Nagios).</li>
+        <li>Led online payment system (NCTXu) and high-interaction ad service; R&D on high-availability, distributed systems, big data.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="head"><span class="title">Systems Engineer</span><span class="company">VNG</span><span class="dates">Jan 2009 – Jun 2010 · Vietnam</span></div>
+      <ul>
+        <li>Managed ZingChat messaging platform (similar to QQ); security, networking, platform integration.</li>
+        <li>Developed services using Unix low-level kernel APIs in C/C++; automated control and monitoring with scripting.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>Languages</h3>
+      <div class="chips"><span class="chip">C/C++</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">Rust</span><span class="chip">SQL</span></div>
+    </div>
+    <div class="skill-card">
+      <h3>Systems &amp; Infra</h3>
+      <div class="chips"><span class="chip">Unix/Linux</span><span class="chip">OS Tuning</span><span class="chip">Kernel APIs</span><span class="chip">High-Load Systems</span><span class="chip">Distributed Systems</span><span class="chip">HAProxy</span><span class="chip">Nginx</span></div>
+    </div>
+    <div class="skill-card">
+      <h3>Cloud &amp; CDN</h3>
+      <div class="chips"><span class="chip">CDN</span><span class="chip">WAF</span><span class="chip">Media Streaming</span><span class="chip">OpenStack</span><span class="chip">DNS</span><span class="chip">DBaaS</span></div>
+    </div>
+    <div class="skill-card">
+      <h3>Data &amp; ML</h3>
+      <div class="chips"><span class="chip">Hadoop</span><span class="chip">Hive</span><span class="chip">Big Data</span><span class="chip">Machine Learning</span><span class="chip">Customer Data Platform</span><span class="chip">Business Intelligence</span></div>
+    </div>
+    <div class="skill-card">
+      <h3>Blockchain</h3>
+      <div class="chips"><span class="chip">Layer 2 Research</span><span class="chip">Stellar Soroban</span><span class="chip">Base L2</span><span class="chip">Smart Contracts</span><span class="chip">BDN</span><span class="chip">NFT Tokenization</span></div>
+    </div>
+    <div class="skill-card">
+      <h3>Leadership</h3>
+      <div class="chips"><span class="chip">Team Leadership</span><span class="chip">Product Ownership</span><span class="chip">R&amp;D Management</span><span class="chip">System Architecture</span><span class="chip">AI Agent Tooling</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="proj">
+      <h3><a href="https://github.com/baysao/vtradingview" target="_blank" rel="noopener">vtradingview</a></h3>
+      <p class="desc">Hosted TradeX on Rust: Axum server, Google sign-in, multi-user workspaces, Tauri 2 desktop app. A self-hosted charting terminal.</p>
+      <div class="tags"><span class="tag">Rust</span><span class="tag">Axum</span><span class="tag">Tauri 2</span></div>
+    </div>
+    <div class="proj">
+      <h3><a href="https://github.com/baysao/rwa" target="_blank" rel="noopener">rwa</a></h3>
+      <p class="desc">Infrastructure for issuing, custodying, and servicing tokenized urban &amp; infrastructure bonds on Stellar Soroban (HCMC International Financial Center).</p>
+      <div class="tags"><span class="tag">Stellar</span><span class="tag">Soroban</span><span class="tag">RWA</span></div>
+    </div>
+    <div class="proj">
+      <h3><a href="https://github.com/baysao/WeChain" target="_blank" rel="noopener">WeChain</a></h3>
+      <p class="desc">Private blockchain Layer 1 for the AN PHÚ holding ecosystem — shared settlement and asset-tokenization layer built on a private Stellar network.</p>
+      <div class="tags"><span class="tag">Blockchain</span><span class="tag">Layer 1</span><span class="tag">Stellar</span></div>
+    </div>
+    <div class="proj">
+      <h3><a href="https://github.com/baysao/HotCarMint" target="_blank" rel="noopener">HotCarMint</a></h3>
+      <p class="desc">Vehicle NFT tokenization on Base L2 with atomic-swap smart contracts.</p>
+      <div class="tags"><span class="tag">Base L2</span><span class="tag">NFT</span><span class="tag">Smart Contracts</span></div>
+    </div>
+    <div class="proj">
+      <h3><a href="https://github.com/baysao/dot.agents" target="_blank" rel="noopener">dot.agents</a></h3>
+      <p class="desc">Agent skills collection for Claude Code / Codex — DevOps, harness engineering, PAUL workflow.</p>
+      <div class="tags"><span class="tag">AI Agents</span><span class="tag">Claude Code</span><span class="tag">Codex</span></div>
+    </div>
+    <div class="proj">
+      <h3><a href="https://github.com/baysao/MassbitRoute" target="_blank" rel="noopener">MassbitRoute</a></h3>
+      <p class="desc">Decentralized blockchain distribution network (BDN) with global optimized servers.</p>
+      <div class="tags"><span class="tag">BDN</span><span class="tag">Blockchain</span><span class="tag">Distributed</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu-grid">
+    <div class="edu">
+      <h3>Lomonosov Moscow State University (MSU)</h3>
+      <div class="meta">Specialist, Applied Mathematics and Computer Science · 2003 – 2008</div>
+    </div>
+    <div class="edu">
+      <h3>Ho Chi Minh City University of Natural Sciences</h3>
+      <div class="meta">Bachelor's degree, Physical Sciences · 2001 – 2002</div>
+    </div>
+  </div>
+</section>
+
+<section id="certs">
+  <h2>Certifications</h2>
+  <div class="cert-list">
+    <span class="cert">Certificate of Completion: AI Fluency Framework &amp; Foundations</span>
+    <span class="cert">Certificate of completion: Claude code 101</span>
+    <span class="cert">Certificate of completion: Introduction to agent skills</span>
+    <span class="cert">Certificate of completion: Claude 101</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Open to senior fullstack / systems / infrastructure / blockchain roles and consulting. Reach out by email.</p>
+    <div class="links">
+      <a class="btn btn-primary" href="mailto:baysao@gmail.com" style="background:var(--accent);color:#fff">baysao@gmail.com</a>
+      <a class="btn btn-ghost" href="https://github.com/baysao" target="_blank" rel="noopener" style="background:var(--surface-2);color:var(--text);border-color:var(--border)">GitHub</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/baysao" target="_blank" rel="noopener" style="background:var(--surface-2);color:var(--text);border-color:var(--border)">LinkedIn</a>
+      <a class="btn btn-ghost" href="assets/Profile.pdf" target="_blank" rel="noopener" style="background:var(--surface-2);color:var(--text);border-color:var(--border)">Download CV (PDF)</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">© 2026 Victor Tran · Built with care · <a href="https://github.com/baysao/baysao">Profile repo</a></div>
+</footer>
+
+</body>
+</html>
