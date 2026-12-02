@@ -40,6 +40,12 @@ Solabit ([solabit.com](http://solabit.com)) is my company: domains, hosting, VPS
 - **Action:** Replaced the Python hub with a Rust (Axum, tokio, sqlx) server; added Google sign-in that syncs layouts, drawings and Pine scripts per user; wrapped the same site in a Tauri 2 desktop app.
 - **Result:** Live at [vtradingview.com](https://vtradingview.com/hub.html).
 
+**[HotCarMint](https://github.com/baysao/HotCarMint), vehicle ownership tokenization on Base L2**
+- **Background:** A Solabit client needed one tamper-proof record of vehicle ownership and maintenance history, replacing fragmented paper titles that leave room for title fraud.
+- **My responsibilities:** Designed and built the smart contracts and the web app.
+- **Action:** Wrote three Solidity contracts: a vehicle NFT with hashed-VIN uniqueness checks, an atomic-swap escrow for peer-to-peer sales, and a service-history ledger that only authorized workshops can write to. Built the Next.js app (RainbowKit, wagmi) with a workshop portal, storing documents on IPFS.
+- **Result:** All three contracts deployed on the Base Sepolia testnet.
+
 **[WeChain](https://github.com/baysao/WeChain), private Layer 1 for the AP Holding ecosystem**
 - **Background:** Five business units of the AP Holding ecosystem, a Solabit client, need one shared settlement and asset-issuance layer, on a closed network with near-zero fees.
 - **My responsibilities:** Architecture and platform selection.
@@ -119,7 +125,7 @@ Solabit ([solabit.com](http://solabit.com)) is my company: domains, hosting, VPS
 - **Leadership:** engineering and R&D management, hiring and growing teams, technical product ownership, architecture review
 - **Systems:** high-load distributed systems, CDN and streaming, DNS, high availability, Linux/Unix performance tuning, networking and security
 - **Data:** customer data platforms, BI and real-time analytics, Hadoop and Hive, applied machine learning
-- **Fintech and blockchain:** trading systems and order routing, Stellar and Soroban smart contracts, tokenized assets and compliance
+- **Fintech and blockchain:** trading systems and order routing, Stellar and Soroban smart contracts, Solidity on Base L2, tokenized assets and compliance
 - **Languages:** Go, Rust, C/C++, Java, Python, JavaScript/TypeScript
 - **AI tooling:** Anthropic certificates: AI Fluency Framework and Foundations, Claude 101, Claude Code 101, Claude Code in Action, Introduction to Agent Skills
 - **Spoken languages:** Vietnamese (native), English, Russian
