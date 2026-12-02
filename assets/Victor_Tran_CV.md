@@ -6,17 +6,51 @@ GitHub: [baysao.github.io](http://baysao.github.io) | Work: [codelight.tech](htt
 
 **I build and lead the teams behind national-scale traffic: a telco-grade CDN connected to Vietnam's top three carriers, an ad platform serving 150M+ impressions a day across VnExpress, and cloud DNS, database and CDN services at VNG Cloud.**
 
-Over 17 years I have moved from Unix kernel-level engineering at VNG to leading R&D for blockchain infrastructure at Codelight and data platforms at 9Pay, and I am now looking to lead engineering organizations as a Director of Engineering. I write publicly about engineering and AI on my two blogs.
+Over 17 years I have moved from Unix kernel-level engineering at VNG to leading R&D for blockchain infrastructure at Codelight and data platforms at 9Pay. Since 2025 I have run Solabit as CEO and CTO, building trading and asset-tokenization platforms, and I am now looking to lead engineering organizations as a Director of Engineering. I write publicly about engineering and AI on my two blogs.
 
 ---
 
 ## Experience
 
-### 9Pay | Research and Development Manager | Oct 2023 - Present
+### Solabit | CEO and CTO | Jan 2025 - Present
+
+Solabit ([solabit.com](http://solabit.com)) is my company: domains, hosting, VPS, business email and digital-signature (CA) services, plus product engineering for fintech and asset-tokenization clients, including the Ho Chi Minh City International Financial Center and the AP Holding ecosystem. I lead a team of under 10 engineers.
+
+**[VComex](https://github.com/baysao/vcomex), commodity derivatives trading platform**
+- **Background:** Brokers trading on the Mercantile Exchange of Vietnam (MXV) need order entry, real-time risk checks and a brokerage and accounting back office that never loses a cent to floating-point error.
+- **My responsibilities:** Designed the architecture and led the team that built the platform: Go order engine and services, Next.js web trading app and Flutter mobile app.
+- **Action:**
+  - Built the backend in Go on clean-architecture lines (domain, use case, adapter, delivery), with PostgreSQL via pgx and all money in `shopspring/decimal` and `NUMERIC(18,4)`.
+  - Put risk checks and order routing on one core path and wrote benchmarks for it (`BenchmarkPlaceOrder`), measuring TPS and p50/p95/p99 latency.
+  - Built the web trading app in Next.js and the mobile app in Flutter; Docker Compose runs the full local stack (PostgreSQL, Redis, Kafka, order engine, web).
+- **Result:** Measured 5,000 TPS and P99 under 5 ms on the core order path; 178 Go test files.
+
+**[rwa](https://github.com/baysao/rwa), tokenized urban and infrastructure bonds on Stellar Soroban**
+- **Background:** The Ho Chi Minh City International Financial Center, a Solabit client, needs to issue urban and infrastructure bonds to institutional investors with zero compliance-violating transfers and an enforced public-debt ceiling.
+- **My responsibilities:** Owned the client engagement and the architecture; designed and built the contracts, indexer and investor portals with the team.
+- **Action:**
+  - Wrote four Soroban contracts in Rust: issuance registry, compliance (KYC, jurisdiction rules, investor tiers), a bond token whose every transfer passes the compliance check, and coupon payout.
+  - Built a Rust (Axum, sqlx) indexer that decodes contract events into PostgreSQL and serves a REST API and Prometheus metrics, plus unsigned-transaction builders so keys never touch the server.
+  - Built four Next.js portals signing through the Freighter wallet; admin keys use 2-of-3 multi-sig.
+- **Result:** Contracts deployed and portals live on Stellar testnet (`v0.1.0`); mainnet launch and the first tranche are in progress, after an external security audit.
+
+**[vtradingview](https://github.com/baysao/vtradingview), hosted charting platform**
+- **Background:** The TradeX charting tool needed Python, a terminal and a single browser's storage, so it could not be offered as a public service.
+- **My responsibilities:** Rebuilt the server and shipped the hosted product.
+- **Action:** Replaced the Python hub with a Rust (Axum, tokio, sqlx) server; added Google sign-in that syncs layouts, drawings and Pine scripts per user; wrapped the same site in a Tauri 2 desktop app.
+- **Result:** Live at [vtradingview.com](https://vtradingview.com/hub.html).
+
+**[WeChain](https://github.com/baysao/WeChain), private Layer 1 for the AP Holding ecosystem**
+- **Background:** Five business units of the AP Holding ecosystem, a Solabit client, need one shared settlement and asset-issuance layer, on a closed network with near-zero fees.
+- **My responsibilities:** Architecture and platform selection.
+- **Action:** Compared Stellar, Hyperledger Besu, Cosmos SDK and Hyperledger Fabric; chose a private Stellar network (closed quorum, 4-of-5 threshold), with gates that fall back automatically to a database-first design if the operations spike or legal review fails.
+- **Result:** Design approved; the system is in the design and operations-spike phase, with no production code yet.
+
+### 9Pay | Research and Development Manager | Oct 2023 - Dec 2024
 
 **Customer Data Platform (CDP) and Business Intelligence system**
 - **Background:** Customer data at 9Pay, a payment company, sat across separate systems, so marketing and sales could not see one view of a customer, and reporting was slow to assemble.
-- **My responsibilities:** Lead an R&D team of 10 engineers; led the development of the CDP and designed and built the BI system.
+- **My responsibilities:** Led an R&D team of 10 engineers; led the development of the CDP and designed and built the BI system.
 - **Action:**
   - Centralized customer data from multiple sources into the CDP, working with cross-functional teams to streamline the data pipelines for processing and storage.
   - Built the BI layer on top of the integrated sources for real-time analytics and reporting.
@@ -71,7 +105,7 @@ Over 17 years I have moved from Unix kernel-level engineering at VNG to leading 
 - **Action:** Built a high-performance, highly available ad-serving backend and shaped the product around how advertising networks actually sell and deliver inventory.
 - **Result:** eClick.vn handled over 150 million impressions per day.
 
-### Earlier experience (2009 - 2015)
+### Earlier experience (2009 - 2016)
 
 - **Goldsun Focus Media, Technical Manager (2015 - 2016):** led a location-based WiFi marketing platform on Meteor and Node.js, with custom OpenWrt firmware for network performance and security.
 - **VietbuzzAd, Technical Manager (2014 - 2015):** technical advisor and team lead for client sites including KFC Vietnam and CGV; built 1ClickFM, a leading social radio platform in Vietnam.
@@ -85,7 +119,8 @@ Over 17 years I have moved from Unix kernel-level engineering at VNG to leading 
 - **Leadership:** engineering and R&D management, hiring and growing teams, technical product ownership, architecture review
 - **Systems:** high-load distributed systems, CDN and streaming, DNS, high availability, Linux/Unix performance tuning, networking and security
 - **Data:** customer data platforms, BI and real-time analytics, Hadoop and Hive, applied machine learning
-- **Languages:** C/C++, Java, Python, JavaScript (Node.js)
+- **Fintech and blockchain:** trading systems and order routing, Stellar and Soroban smart contracts, tokenized assets and compliance
+- **Languages:** Go, Rust, C/C++, Java, Python, JavaScript/TypeScript
 - **AI tooling:** Anthropic certificates: AI Fluency Framework and Foundations, Claude 101, Claude Code 101, Claude Code in Action, Introduction to Agent Skills
 - **Spoken languages:** Vietnamese (native), English, Russian
 
